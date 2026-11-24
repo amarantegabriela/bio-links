@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ExternalLink } from "lucide-react";
-import { profile, tabs, setup, devFree, devProducts, generalLinks, footer } from "./data.js";
+import { profile, tabs, blackFriday, setup, devFree, devProducts, generalLinks, footer } from "./data.js";
 import { getIcon } from "./icons.js";
 
 const ext = { target: "_blank", rel: "noopener noreferrer" };
@@ -42,10 +42,16 @@ function Header() {
 
 function Tabs({ active, onChange }) {
   return (
-    <div role="tablist" className="mt-8 grid grid-cols-2 gap-1 rounded-2xl border border-line bg-white p-1 shadow-sm">
+    <div
+      role="tablist"
+      style={{ gridTemplateColumns: `repeat(${tabs.length}, minmax(0, 1fr))` }}
+      className="mt-8 grid gap-1 rounded-2xl border border-line bg-white p-1 shadow-sm"
+    >
       {tabs.map((t) => {
         const Icon = getIcon(t.icon);
         const on = active === t.id;
+        // Destaque sutil (ex: Black Friday): borda âmbar + ícone dourado quando não selecionada
+        const hl = t.highlight && !on;
         return (
           <button
             key={t.id}
@@ -53,10 +59,14 @@ function Tabs({ active, onChange }) {
             aria-selected={on}
             onClick={() => onChange(t.id)}
             className={`flex cursor-pointer items-center justify-center gap-2 rounded-xl px-2 py-2.5 text-sm font-medium transition-all duration-200 ${
-              on ? "bg-espresso text-cream shadow" : "text-espresso/70 hover:bg-cream"
+              on
+                ? "bg-espresso text-cream shadow"
+                : hl
+                  ? "border border-amber-400/70 bg-amber-50/60 text-espresso hover:bg-amber-50"
+                  : "text-espresso/70 hover:bg-cream"
             }`}
           >
-            <Icon size={16} className={on ? "text-caramel" : ""} />
+            <Icon size={16} className={on ? "text-amber-400" : hl ? "text-amber-500" : ""} />
             <span className="hidden sm:inline">{t.label}</span>
             <span className="sm:hidden">{t.short}</span>
           </button>
@@ -180,7 +190,11 @@ export default function App() {
         </div>
         <Tabs active={active} onChange={setActive} />
         <section role="tabpanel" key={active} className="mt-5">
-          {active === "dev" ? (
+          {active === "blackfriday" ? (
+            <div className="grid grid-cols-2 gap-3">
+              {blackFriday.map((i) => <ProductCard key={i.title} item={i} />)}
+            </div>
+          ) : active === "dev" ? (
             <div className="flex flex-col gap-8">
               <div>
                 <SectionTitle>🎁 Kit Estudante & Recursos Gratuitos</SectionTitle>

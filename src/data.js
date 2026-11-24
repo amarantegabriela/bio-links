@@ -19,8 +19,44 @@ export const profile = {
 };
 
 export const tabs = [
+  // 🔥 BLACK FRIDAY (temporário): para remover, apague esta linha, o bloco `blackFriday` abaixo
+  // e volte o 1º item de `generalLinks` ao original (veja comentário lá).
+  { id: "blackfriday", label: "Black Friday", short: "Black Friday", icon: "Flame", highlight: true },
   { id: "dev", label: "Dev & Estudos", short: "Dev & Estudos", icon: "Terminal" },
   { id: "setup", label: "Meu Setup & Favoritos", short: "Setup", icon: "Coffee" },
+];
+
+// ---- 🔥 Aba "Black Friday" (TEMPORÁRIA: apague este bloco inteiro no fim da campanha) ----
+// Cole abaixo o link completo de afiliada (`url`) e a imagem (`image`) da Amazon.
+// `badge` é opcional: etiqueta no canto do card.
+export const blackFriday = [
+  {
+    title: "Teclado sem fio logitech",
+    description: "39% OFF. Dá para usar no notebook, no tablet e no celular!",
+    badge: "Oferta Black",
+    category: "Black Friday",
+    icon: "Flame",
+    image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61vqjDT56wL._AC_SL1500_.jpg", 
+    url: "https://www.amazon.com.br/dp/B0CJ3WFW9H?coliid=I3814W1G5WW10K&colid=2EX2H3075LIXC&th=1&linkCode=ll2&tag=gabiamarante-20&linkId=8e9e57a4c8ca21a4482bdb174fa62856&ref_=as_li_ss_tl",
+  },
+  {
+    title: "Headset Gamer com Microfone Havit",
+    description: "36% OFF",
+    badge: "Destaque",
+    category: "Black Friday",
+    icon: "Flame",
+    image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71yVhRlcJdL._AC_SL1500_.jpg",
+    url: "https://www.amazon.com.br/dp/B07Y2G7VX5?coliid=I20NKQR3WXHRXX&colid=2EX2H3075LIXC&th=1&linkCode=ll2&tag=gabiamarante-20&linkId=02d20d44666051e606e3e9c91e1e7549&ref_=as_li_ss_tl",
+  },
+  {
+    title: "Suporte articulado",
+    description: "Esse eu AMO e esta valendo muito a pena.",
+    badge: "Oferta Black",
+    category: "Black Friday",
+    icon: "Flame",
+    image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61-TzEg09KL._AC_SL1500_.jpg", 
+    url: "https://www.amazon.com.br/dp/B0765KZ264?coliid=I2E0DK5JS8I2LJ&colid=2EX2H3075LIXC&th=1&linkCode=ll2&tag=gabiamarante-20&linkId=a4464ada1e42a8d958a351a06690dbe6&ref_=as_li_ss_tl",
+  },
 ];
 
 // ---- Aba "Dev & Estudos" ----
@@ -66,7 +102,7 @@ export const devProducts = [
     badge: "Dica Dev",
     icon: "BookOpen",
     image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/91sTrQDm3PL._SL1500_.jpg",
-    url: "https://www.amazon.com.br/dp/8582606877?bestFormat=true&k=o+programador+pragm%C3%A1tico+2+edi%C3%A7%C3%A3o&crid=2FO3J0Y58L1RT&sprefix=o+programa&linkCode=ll2&tag=gabiamarante-20&linkId=0df3964b6f07f57461b2d7a0e91856fe&ref_=as_li_ss_tl",
+    url: "https://www.amazon.com.br/Programador-Pragm%C3%A1tico-2ed-jornada-maestria/dp/8582606877?pd_rd_w=uTMaK&content-id=amzn1.sym.630c22b4-f196-4460-bfb6-1ecd88f12876&pf_rd_p=630c22b4-f196-4460-bfb6-1ecd88f12876&pf_rd_r=RWG68SB33G3EVNAMPB6P&pd_rd_wg=Rpkt2&pd_rd_r=d052d7d8-acc4-4017-803e-8bc1b246398d&pd_rd_i=8582606877&linkCode=ll2&tag=gabiamarante-20&linkId=e139de891a51c95ab709e6a934028265&ref_=as_li_ss_tl",
   },
 ];
 
@@ -133,19 +169,24 @@ export const setup = [
 
 // Seção 3 — vitrines gerais (sem foto de produto), exibidas no topo da página
 export const generalLinks = [
+  // 🔥 BLACK FRIDAY (temporário). Para voltar ao normal, troque as 3 linhas marcadas por:
+  //   title: "Vai comprar algo na Amazon hoje?", shortTitle: "Ofertas na Amazon",
+  //   description: "Use meu link de apoio (sem custo extra) ou veja as ofertas do dia"
+  // e use a `url` original (https://www.amazon.com.br/blackfriday?...&tag=gabiamarante-20...).
   {
-    title: "Vai comprar algo na Amazon hoje?",
-    shortTitle: "Ofertas na Amazon",
-    description: "Use meu link de apoio (sem custo extra) ou veja as ofertas do dia",
+    title: "Achadinhos Dev na Black da Amazon", // BF
+    shortTitle: "Lista Dev na Black da AMZ", // BF
+    description: "Minha lista curada de ofertas na Amazon", // BF
     icon: "ShoppingBag",
-    url: "https://www.amazon.com.br/blackfriday?pd_rd_w=MtiXL&content-id=amzn1.sym.e5e829a9-f269-4a06-a2be-b44ea88f7b97&pf_rd_p=e5e829a9-f269-4a06-a2be-b44ea88f7b97&pf_rd_r=D79P754SBD06H61REENM&pd_rd_wg=oMer7&pd_rd_r=4cb28bcc-d91c-4056-acfc-ed16fc12e4aa&ascsubtag=srctok-140c1081e07d0151&btn_type=ss&btn_ref=srctok-140c1081e07d0151&bubble-id=deals-todasofertas&linkCode=ll2&tag=gabiamarante-20&linkId=e0e1d4bb985fa83e6c7a2eb7c8e6fe03&ref_=as_li_ss_tl",
+    url: "https://www.amazon.com.br/hz/wishlist/ls/2EX2H3075LIXC?&linkCode=ll2&tag=gabiamarante-20&linkId=e56e51fd6da4722a32681bcc7c07e274&ref_=as_li_ss_tl", // BF
+    _originalUrl: "https://www.amazon.com.br/blackfriday?pd_rd_w=MtiXL&content-id=amzn1.sym.e5e829a9-f269-4a06-a2be-b44ea88f7b97&pf_rd_p=e5e829a9-f269-4a06-a2be-b44ea88f7b97&pf_rd_r=D79P754SBD06H61REENM&pd_rd_wg=oMer7&pd_rd_r=4cb28bcc-d91c-4056-acfc-ed16fc12e4aa&ascsubtag=srctok-140c1081e07d0151&btn_type=ss&btn_ref=srctok-140c1081e07d0151&bubble-id=deals-todasofertas&linkCode=ll2&tag=gabiamarante-20&linkId=e0e1d4bb985fa83e6c7a2eb7c8e6fe03&ref_=as_li_ss_tl",
   },
   {
-    title: "Minha Lista & Achados no Mercado Livre",
-    shortTitle: "Minha Lista no Mercado Livre",
+    title: "Achadinhos Dev na Black do ML",
+    shortTitle: "Lista Dev na lista do ML",
     description: "Todos os meus produtos recomendados em um só lugar",
     icon: "Sparkles",
-    url: "https://meli.la/14zoWjF",
+    url: "https://meli.la/2d6euJh",
   },
 ];
 
