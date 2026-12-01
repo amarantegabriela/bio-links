@@ -57,6 +57,15 @@ export const blackFriday = [
     image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61-TzEg09KL._AC_SL1500_.jpg", 
     url: "https://www.amazon.com.br/dp/B0765KZ264?coliid=I2E0DK5JS8I2LJ&colid=2EX2H3075LIXC&th=1&linkCode=ll2&tag=gabiamarante-20&linkId=a4464ada1e42a8d958a351a06690dbe6&ref_=as_li_ss_tl",
   },
+  {
+    title: "O Mito do normal",
+    description: "Gabor Maté discute os mitos mais comuns sobre a origem das doenças e a natureza dos vícios, revelando conexões surpreendentes entre o sofrimento individual e o papel da sociedade no adoecimento coletivo.",
+    badge: "Oferta Black",
+    category: "Black Friday",
+    icon: "Flame",
+    image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/912a+dzkv0L._SL1500_.jpg", 
+    url: "https://www.amazon.com.br/mito-normal-Trauma-sa%C3%BAde-doente/dp/6555646764?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dib=eyJ2IjoiMSJ9.CLttyaxAGJJb6AEACPrbuxNKBN_aWSMrXG0R71p4RT7tZ1lb753iKP4wkVLoFrN4_BJYTIEtqeyFiV0-e00lex3IJUfLokSpczjlOPXrjIc_rbPQLB4NLvk26cAucn4ZDKlbAXtIAFK1tFFozZExjqEOOMFQdx2NMPfagJW-hS0-7BQ1EhxKyzUFmsK1pZuq0mMe8y0CEwG_pdN-VdU131qFyBxxMI75e3PdPrq6hKQ.G1V6NCqBo52NQRVlp7h1ucP2gSFrhUaYw_nvBjtj4w0&dib_tag=se&keywords=o+mito+do+normal&qid=1796086728&s=books&sr=1-1&linkCode=ll2&tag=gabiamarante-20&linkId=e39be6dcc44e0d9da956719f412827c0&ref_=as_li_ss_tl",
+  },
 ];
 
 // ---- Aba "Dev & Estudos" ----
